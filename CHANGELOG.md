@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.1](https://github.com/crafthippie/owntech/compare/v3.5.0...v3.5.1) (2026-11-30)
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#155](https://github.com/crafthippie/owntech/issues/155)) ([6f1356a](https://github.com/crafthippie/owntech/commit/6f1356a2035b7aa04cb169f3b08c954235a121d5))
+* **patch:** pin quay.io/crafthippie/owntech docker tag to e07c67d ([#154](https://github.com/crafthippie/owntech/issues/154)) ([0dae857](https://github.com/crafthippie/owntech/commit/0dae857b34dfc46caf334431a7007a45af34a25f))
+
 ## [3.5.0](https://github.com/crafthippie/owntech/compare/v3.4.2...v3.5.0) (2026-11-23)
 
 ### Features
