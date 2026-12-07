@@ -26,6 +26,6 @@ secretGenerator:
 images:
   - name: minecraft-server
     newName: quay.io/crafthippie/owntech
-    newTag: 3.5.2
+    newTag: 3.5.2@sha256:3406eb0d4f55efee9ffd0a3828e6c0c82626c6fb05f24ba4329e57c3c10195fb
 
 ...
