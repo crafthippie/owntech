@@ -1,7 +1,7 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 
 [tools]
-hugo = "0.171.2"
+hugo = "0.172.0"
 java = "26.0.2"
 node = "26"
 prek = "0.6.1"
