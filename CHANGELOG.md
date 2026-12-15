@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.5.3](https://github.com/crafthippie/owntech/compare/v3.5.2...v3.5.3) (2026-12-15)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.2 ([#163](https://github.com/crafthippie/owntech/issues/163)) ([b3b723a](https://github.com/crafthippie/owntech/commit/b3b723a3ec024804fa6b6997a48d4135419e5591))
+* **mise:** update dependency hugo to v0.172.0 ([#164](https://github.com/crafthippie/owntech/issues/164)) ([e0c7b00](https://github.com/crafthippie/owntech/commit/e0c7b000687c195e7a23b534a028575167a62e98))
+* **mise:** update dependency hugo to v0.172.1 ([#165](https://github.com/crafthippie/owntech/issues/165)) ([3ba7a13](https://github.com/crafthippie/owntech/commit/3ba7a13ea14620103577755c0dad0307ed17bfbe))
+* **mise:** update dependency hugo to v0.172.2 ([#166](https://github.com/crafthippie/owntech/issues/166)) ([ab8f2cb](https://github.com/crafthippie/owntech/commit/ab8f2cbf098734f70b52d363f2b22021212e1043))
+* **mise:** update dependency hugo to v0.172.3 ([#167](https://github.com/crafthippie/owntech/issues/167)) ([6878703](https://github.com/crafthippie/owntech/commit/6878703a2713119a073e998bbea4fa2d9acc3e27))
+* **patch:** pin quay.io/crafthippie/owntech docker tag to 3406eb0 ([#162](https://github.com/crafthippie/owntech/issues/162)) ([7f2a90f](https://github.com/crafthippie/owntech/commit/7f2a90fb32aa12016b8b7a90b471da7034d073f0))
+
 ## [3.5.2](https://github.com/crafthippie/owntech/compare/v3.5.1...v3.5.2) (2026-12-07)
 
 ### Dependencies
