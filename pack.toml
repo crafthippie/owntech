@@ -1,6 +1,6 @@
 name = "owntech"
 author = "Thomas Boerger"
-version = "3.5.3"
+version = "3.5.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
